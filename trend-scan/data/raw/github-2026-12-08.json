@@ -1,0 +1,209 @@
+{
+  "source": "github",
+  "fetched_at": "2026-12-08T18:35:52.593900+00:00",
+  "date": "2026-12-08",
+  "items": [
+    {
+      "id": "VoronDesign/Voron-2",
+      "repo": "VoronDesign/Voron-2",
+      "category": "Printer Design",
+      "name": "Voron-2",
+      "description": "Voron 2 CoreXY 3D Printer design",
+      "stars": 4637,
+      "forks": 1097,
+      "watchers": 332,
+      "open_issues_count": 38,
+      "pushed_at": "2026-10-22T01:39:12Z",
+      "url": "https://github.com/VoronDesign/Voron-2",
+      "latest_release": {
+        "tag": "V2.4r2",
+        "name": "VORON V2.4r2",
+        "body_excerpt": "### Release Notes\r\n\r\nThis release contains QoL updates and improvements to the official release of the VORON2.4 3d printer.\r\nFor more detailed information about V2.4 itself, please refer to the offici…",
+        "published_at": "2022-02-23T20:59:10Z",
+        "url": "https://github.com/VoronDesign/Voron-2/releases/tag/V2.4r2"
+      }
+    },
+    {
+      "id": "Rat-Rig/V-core-3",
+      "repo": "Rat-Rig/V-core-3",
+      "category": "Printer Design",
+      "name": "V-core-3",
+      "description": null,
+      "stars": 360,
+      "forks": 185,
+      "watchers": 32,
+      "open_issues_count": 29,
+      "pushed_at": "2023-08-23T08:27:42Z",
+      "url": "https://github.com/Rat-Rig/V-core-3",
+      "latest_release": {
+        "tag": "1.0.4",
+        "name": "1.0.4 - The Final V-Core 3.0 Release",
+        "body_excerpt": "1.0.4 marks the final release of the V-Core 3.0 design, all future commits / releases will be based upon the V-Core 3.1 design and beyond.\r\n\r\nAs previously mentioned in 1.0.3, all commits both since,…",
+        "published_at": "2022-07-01T08:51:43Z",
+        "url": "https://github.com/Rat-Rig/V-core-3/releases/tag/1.0.4"
+      }
+    },
+    {
+      "id": "Klipper3d/klipper",
+      "repo": "Klipper3d/klipper",
+      "category": "Firmware",
+      "name": "klipper",
+      "description": "Klipper is a 3d-printer firmware",
+      "stars": 12138,
+      "forks": 5975,
+      "watchers": 374,
+      "open_issues_count": 271,
+      "pushed_at": "2026-12-05T15:27:52Z",
+      "url": "https://github.com/Klipper3d/klipper",
+      "latest_release": null
+    },
+    {
+      "id": "KalicoCrew/kalico",
+      "repo": "KalicoCrew/kalico",
+      "category": "Firmware",
+      "name": "kalico",
+      "description": "Klipper, but Limitless",
+      "stars": 755,
+      "forks": 319,
+      "watchers": 18,
+      "open_issues_count": 80,
+      "pushed_at": "2026-12-04T16:59:38Z",
+      "url": "https://github.com/KalicoCrew/kalico",
+      "latest_release": null
+    },
+    {
+      "id": "Duet3D/RepRapFirmware",
+      "repo": "Duet3D/RepRapFirmware",
+      "category": "Firmware",
+      "name": "RepRapFirmware",
+      "description": "OO C++ RepRap Firmware",
+      "stars": 1061,
+      "forks": 591,
+      "watchers": 129,
+      "open_issues_count": 241,
+      "pushed_at": "2026-12-08T14:32:28Z",
+      "url": "https://github.com/Duet3D/RepRapFirmware",
+      "latest_release": {
+        "tag": "3.7.1",
+        "name": "Release 3.7.1",
+        "body_excerpt": "This is firmware 3.7.1, the second stable release of the 3.7 line. It adds feed hold (M25.1), support for CAN0 as a second CAN-FD bus on the MB6HC and MB6XD, much faster file uploads over USB and a la…",
+        "published_at": "2026-12-08T10:00:38Z",
+        "url": "https://github.com/Duet3D/RepRapFirmware/releases/tag/3.7.1"
+      }
+    },
+    {
+      "id": "OrcaSlicer/OrcaSlicer",
+      "repo": "OrcaSlicer/OrcaSlicer",
+      "category": "Slicer",
+      "name": "OrcaSlicer",
+      "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
+      "stars": 16819,
+      "forks": 3656,
+      "watchers": 159,
+      "open_issues_count": 2106,
+      "pushed_at": "2026-12-08T17:19:13Z",
+      "url": "https://github.com/OrcaSlicer/OrcaSlicer",
+      "latest_release": {
+        "tag": "v2.5.3",
+        "name": "OrcaSlicer V2.5.3 Official Release",
+        "body_excerpt": "# What's Changed\n\nThis is the OrcaSlicer V2.5.3 release, a maintenance update on top of 2.5.2. Thank you to everyone who reported problems with 2.5.2!\n\nIt fixes crashes on the Calibration tab, in the…",
+        "published_at": "2026-11-28T14:41:42Z",
+        "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
+      }
+    },
+    {
+      "id": "prusa3d/PrusaSlicer",
+      "repo": "prusa3d/PrusaSlicer",
+      "category": "Slicer",
+      "name": "PrusaSlicer",
+      "description": "G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)",
+      "stars": 9557,
+      "forks": 2421,
+      "watchers": 252,
+      "open_issues_count": 903,
+      "pushed_at": "2026-12-02T13:40:16Z",
+      "url": "https://github.com/prusa3d/PrusaSlicer",
+      "latest_release": {
+        "tag": "version_2.9.7",
+        "name": "PrusaSlicer 2.9.7",
+        "body_excerpt": "# ![PrusaSlicer](https://github.com/prusa3d/PrusaSlicer/raw/master/resources/icons/PrusaSlicer_128px.png) \r\n\r\nThis is final release of PrusaSlicer 2.9.7. This is a small maintenance release fixing sev…",
+        "published_at": "2026-11-02T16:34:50Z",
+        "url": "https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.7"
+      }
+    },
+    {
+      "id": "bambulab/BambuStudio",
+      "repo": "bambulab/BambuStudio",
+      "category": "Slicer",
+      "name": "BambuStudio",
+      "description": "PC Software for BambuLab and other 3D printers",
+      "stars": 5440,
+      "forks": 1214,
+      "watchers": 76,
+      "open_issues_count": 8582,
+      "pushed_at": "2026-12-07T12:52:56Z",
+      "url": "https://github.com/bambulab/BambuStudio",
+      "latest_release": {
+        "tag": "v02.09.02.65",
+        "name": "2.9.2.65 Public Release",
+        "body_excerpt": "> 🌐 [English](#english) | [中文](#中文)\r\n\r\n<a id=\"english\"></a>\r\n## English\r\n\r\nThis Bambu Studio release fixes several known issues.\r\nYou can download the Flathub version for Linux from [Bambu Studio on F…",
+        "published_at": "2026-12-08T03:03:00Z",
+        "url": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65"
+      }
+    },
+    {
+      "id": "supermerill/SuperSlicer",
+      "repo": "supermerill/SuperSlicer",
+      "category": "Slicer",
+      "name": "SuperSlicer",
+      "description": "G-code generator for 3D printers (Prusa, Voron, Creality, etc.)",
+      "stars": 4317,
+      "forks": 537,
+      "watchers": 112,
+      "open_issues_count": 1944,
+      "pushed_at": "2026-12-05T17:56:34Z",
+      "url": "https://github.com/supermerill/SuperSlicer",
+      "latest_release": {
+        "tag": "2.5.59.13",
+        "name": "2.5.59.12-bis edition",
+        "body_excerpt": "A batch of little fixes, the most important one is about fixing seams.\r\n\r\n## bugfixes\r\n * fix wipe tower first layer speeed error.\r\n * fix synch problem for status reporting.\r\n * Trigger change in pro…",
+        "published_at": "2024-07-01T17:08:27Z",
+        "url": "https://github.com/supermerill/SuperSlicer/releases/tag/2.5.59.13"
+      }
+    },
+    {
+      "id": "Ultimaker/Cura",
+      "repo": "Ultimaker/Cura",
+      "category": "Slicer",
+      "name": "Cura",
+      "description": "3D printer / slicing GUI built on top of the Uranium framework",
+      "stars": 7097,
+      "forks": 2173,
+      "watchers": 211,
+      "open_issues_count": 3238,
+      "pushed_at": "2026-12-08T15:22:12Z",
+      "url": "https://github.com/Ultimaker/Cura",
+      "latest_release": {
+        "tag": "5.14.1",
+        "name": "UltiMaker Cura 5.14.1",
+        "body_excerpt": "<H2>Security Vulnerability</H2>\r\nThis release fixes a security vulnerability in how UltiMaker Cura opens project files (.3mf). Opening a specially crafted file from an untrusted source could cause cod…",
+        "published_at": "2026-12-08T12:55:56Z",
+        "url": "https://github.com/Ultimaker/Cura/releases/tag/5.14.1"
+      }
+    },
+    {
+      "id": "beacon3d/beacon_klipper",
+      "repo": "beacon3d/beacon_klipper",
+      "category": "Hardware",
+      "name": "beacon_klipper",
+      "description": "Beacon Klipper Module",
+      "stars": 110,
+      "forks": 38,
+      "watchers": 18,
+      "open_issues_count": 4,
+      "pushed_at": "2026-11-05T22:21:15Z",
+      "url": "https://github.com/beacon3d/beacon_klipper",
+      "latest_release": null
+    }
+  ]
+}
