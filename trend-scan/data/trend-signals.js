@@ -1,11 +1,26 @@
 window.TREND_SIGNALS = {
-  "generated_at": "2026-12-08T18:36:06.230341+00:00",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T21:09:23.362887+00:00",
+  "date": "2026-12-09",
   "mode": "baseline-spike",
   "baseline_days": 30,
-  "history_days_available": 134,
+  "history_days_available": 135,
   "signal_count": 28,
   "signals": [
+    {
+      "key": "manufacturer-bambu-lab-start-small-how-ussa-design-created-a-3d-printed-storage-sys",
+      "topic": "Start small: how USSA Design created a 3D-printed storage system that grows with the workshop",
+      "source": "manufacturer",
+      "category": "Hardware",
+      "detail": "A modular approach to workshop organization, combining desktop 3D printing, practical design and storage",
+      "score": 100.0,
+      "spike": null,
+      "basis": "recency",
+      "engagement": 0,
+      "metric": "Bambu Lab · published 2026-12-09 · 0d ago",
+      "link": "https://blog.bambulab.com/start-small-how-ussa-design-created-a-3d-printed-storage-system-that-grows-with-the-workshop/",
+      "date": "2026-12-09",
+      "rank": 1
+    },
     {
       "key": "manufacturer-bambu-lab-enabling-hope-9000-miles-away",
       "topic": "Enabling hope 9000 miles away",
@@ -16,10 +31,10 @@ window.TREND_SIGNALS = {
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-12-08 · 0d ago",
+      "metric": "Bambu Lab · published 2026-12-08 · 1d ago",
       "link": "https://blog.bambulab.com/enabling-hope-9000-miles-away/",
-      "date": "2026-12-08",
-      "rank": 1
+      "date": "2026-12-09",
+      "rank": 2
     },
     {
       "key": "manufacturer-bambu-lab-designing-together-how-3d-printing-turns-ideas-into-everyday",
@@ -31,10 +46,10 @@ window.TREND_SIGNALS = {
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-12-07 · 1d ago",
+      "metric": "Bambu Lab · published 2026-12-07 · 2d ago",
       "link": "https://blog.bambulab.com/designing-together-how-3d-printing-turns-ideas-into-everyday-solutions-at-the-emerging-tech-lab/",
-      "date": "2026-12-08",
-      "rank": 2
+      "date": "2026-12-09",
+      "rank": 3
     },
     {
       "key": "manufacturer-bambu-lab-from-one-chair-to-nine-how-3d-printing-gave-stormi-the-freed",
@@ -46,10 +61,10 @@ window.TREND_SIGNALS = {
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-12-04 · 4d ago",
+      "metric": "Bambu Lab · published 2026-12-04 · 5d ago",
       "link": "https://blog.bambulab.com/from-one-chair-to-nine-stormi-makegood/",
-      "date": "2026-12-08",
-      "rank": 3
+      "date": "2026-12-09",
+      "rank": 4
     },
     {
       "key": "manufacturer-bambu-lab-more-time-for-the-paintbrush-how-windy-ridge-makers-scaled-t",
@@ -61,10 +76,10 @@ window.TREND_SIGNALS = {
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-12-03 · 5d ago",
+      "metric": "Bambu Lab · published 2026-12-03 · 6d ago",
       "link": "https://blog.bambulab.com/more-time-for-the-paintbrush-how-windy-ridge-makers-scaled-their-print-farm-with-bambu-lab/",
-      "date": "2026-12-08",
-      "rank": 4
+      "date": "2026-12-09",
+      "rank": 5
     },
     {
       "key": "manufacturer-prusa-research-printables-awards-2026-celebrating-the-best-in-3d-printable-",
@@ -76,10 +91,10 @@ window.TREND_SIGNALS = {
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Prusa Research · published 2026-12-03 · 5d ago",
+      "metric": "Prusa Research · published 2026-12-03 · 6d ago",
       "link": "https://blog.prusa3d.com/printables-awards-2026-celebrating-the-best-in-3d-printable-design/",
-      "date": "2026-12-08",
-      "rank": 5
+      "date": "2026-12-09",
+      "rank": 6
     },
     {
       "key": "manufacturer-prusa-research-new-decor-print-sheet-contest-choose-the-next-design-win-a-5",
@@ -91,10 +106,10 @@ window.TREND_SIGNALS = {
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Prusa Research · published 2026-12-03 · 5d ago",
+      "metric": "Prusa Research · published 2026-12-03 · 6d ago",
       "link": "https://blog.prusa3d.com/the-decor-sheet-contest-choose-the-next-design-and-win-a-usd-500-voucher/",
-      "date": "2026-12-08",
-      "rank": 6
+      "date": "2026-12-09",
+      "rank": 7
     },
     {
       "key": "manufacturer-e3d-2026-wrapped-e3d-edition",
@@ -106,10 +121,10 @@ window.TREND_SIGNALS = {
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "E3D · published 2026-12-07 · 1d ago",
+      "metric": "E3D · published 2026-12-07 · 2d ago",
       "link": "https://e3d-online.com/blogs/news/2026-wrapped-e3d-edition",
-      "date": "2026-12-08",
-      "rank": 7
+      "date": "2026-12-09",
+      "rank": 8
     },
     {
       "key": "manufacturer-raspberry-pi-suspend-to-ram-comes-to-raspberry-pi-5",
@@ -121,10 +136,10 @@ window.TREND_SIGNALS = {
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Raspberry Pi · published 2026-12-07 · 1d ago",
+      "metric": "Raspberry Pi · published 2026-12-07 · 2d ago",
       "link": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/",
-      "date": "2026-12-08",
-      "rank": 8
+      "date": "2026-12-09",
+      "rank": 9
     },
     {
       "key": "manufacturer-prusa-research-how-ett-saved-45000-hours-with-3d-printing",
@@ -132,28 +147,13 @@ window.TREND_SIGNALS = {
       "source": "manufacturer",
       "category": "Hardware",
       "detail": "See how ETT Verpackungstechnik saved about 45,000 hours in five years by prototyping and adapting packaging machinery on Prusa printers.",
-      "score": 95.7,
+      "score": 91.3,
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Prusa Research · published 2026-11-30 · 8d ago",
+      "metric": "Prusa Research · published 2026-11-30 · 9d ago",
       "link": "https://blog.prusa3d.com/how-ett-saved-45000-hours-with-3d-printing/",
-      "date": "2026-12-08",
-      "rank": 9
-    },
-    {
-      "key": "github-reprapfirmware-3.7.1",
-      "topic": "Duet3D/RepRapFirmware 3.7.1: Release 3.7.1",
-      "source": "github",
-      "category": "Firmware",
-      "detail": "This is firmware 3.7.1, the second stable release of the 3.7 line. It adds feed hold (M25.1), support for CAN0 as a second CAN-FD bus on the MB6HC and MB6XD, much faster file uploads over USB and a la…",
-      "score": 86.8,
-      "spike": 2.23,
-      "basis": "spike",
-      "engagement": 1061,
-      "metric": "1061 stars · 241 open issues/PRs · 3.7.1 · +1.0 stars/day",
-      "link": "https://github.com/Duet3D/RepRapFirmware/releases/tag/3.7.1",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "rank": 10
     },
     {
@@ -162,13 +162,13 @@ window.TREND_SIGNALS = {
       "source": "manufacturer",
       "category": "Hardware",
       "detail": "Professional scan processing without additional licenses",
-      "score": 78.3,
+      "score": 73.9,
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-11-26 · 12d ago",
+      "metric": "Bambu Lab · published 2026-11-26 · 13d ago",
       "link": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner/",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "rank": 11
     },
     {
@@ -177,13 +177,13 @@ window.TREND_SIGNALS = {
       "source": "manufacturer",
       "category": "Hardware",
       "detail": "It's hard to believe it's been five years since our dear friend and co-founder Sanjay Mortimer passed away. The time has gone in a flash and so much has changed in that time, both here at E3D and acro…",
-      "score": 78.3,
+      "score": 73.9,
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "E3D · published 2026-11-26 · 12d ago",
+      "metric": "E3D · published 2026-11-26 · 13d ago",
       "link": "https://e3d-online.com/blogs/news/sanjay-mortimer-five-years-on-a-legacy-that-keeps-on-growing",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "rank": 12
     },
     {
@@ -192,13 +192,13 @@ window.TREND_SIGNALS = {
       "source": "manufacturer",
       "category": "Hardware",
       "detail": "Flagship architecture, engineered for everyone. The Bambu Lab P3C is designed to offer the best value of any tool changer on the market.",
-      "score": 69.6,
+      "score": 65.2,
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-11-24 · 14d ago",
+      "metric": "Bambu Lab · published 2026-11-24 · 15d ago",
       "link": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "rank": 13
     },
     {
@@ -207,13 +207,13 @@ window.TREND_SIGNALS = {
       "source": "manufacturer",
       "category": "Hardware",
       "detail": "Another Formnext done and dusted! After a busy few days in Frankfurt, we're back at E3D HQ reflecting on another fantastic week of innovation, collaboration and catching up with familiar faces from ac…",
-      "score": 69.6,
+      "score": 65.2,
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "E3D · published 2026-11-24 · 14d ago",
+      "metric": "E3D · published 2026-11-24 · 15d ago",
       "link": "https://e3d-online.com/blogs/news/formnext-2026-from-conversations-to-creations",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "rank": 14
     },
     {
@@ -221,29 +221,58 @@ window.TREND_SIGNALS = {
       "topic": "In 3D printing, the community always triumphs",
       "source": "youtube",
       "detail": "Teaching Tech",
-      "score": 61.5,
+      "score": 61.6,
       "spike": 0.96,
       "basis": "spike",
-      "engagement": 98497,
-      "metric": "98,497 views · 3,513 likes · 11d old",
+      "engagement": 98900,
+      "metric": "98,900 views · 3,519 likes · 12d old",
       "link": "https://www.youtube.com/watch?v=LlQlplzDB-U",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "rank": 15
     },
     {
-      "key": "github-bambustudio-v02.09.02.65",
-      "topic": "bambulab/BambuStudio v02.09.02.65: 2.9.2.65 Public Release",
+      "key": "github-reprapfirmware-3.7.1",
+      "topic": "Duet3D/RepRapFirmware 3.7.1: Release 3.7.1",
+      "source": "github",
+      "category": "Firmware",
+      "detail": "This is firmware 3.7.1, the second stable release of the 3.7 line. It adds feed hold (M25.1), support for CAN0 as a second CAN-FD bus on the MB6HC and MB6XD, much faster file uploads over USB and a la…",
+      "score": 56.2,
+      "spike": -0.32,
+      "basis": "spike",
+      "engagement": 1061,
+      "metric": "1061 stars · 238 open issues/PRs · 3.7.1 · +0.0 stars/day",
+      "link": "https://github.com/Duet3D/RepRapFirmware/releases/tag/3.7.1",
+      "date": "2026-12-09",
+      "rank": 16
+    },
+    {
+      "key": "github-orcaslicer-v2.5.3",
+      "topic": "OrcaSlicer/OrcaSlicer v2.5.3: OrcaSlicer V2.5.3 Official Release",
       "source": "github",
       "category": "Slicer",
-      "detail": "> 🌐 [English](#english) | [中文](#中文)\r\n\r\n<a id=\"english\"></a>\r\n## English\r\n\r\nThis Bambu Studio release fixes several known issues.\r\nYou can download the Flathub version for Linux from [Bambu Studio on F…",
-      "score": 55.5,
-      "spike": -0.38,
+      "detail": "# What's Changed\n\nThis is the OrcaSlicer V2.5.3 release, a maintenance update on top of 2.5.2. Thank you to everyone who reported problems with 2.5.2!\n\nIt fixes crashes on the Calibration tab, in the…",
+      "score": 55.8,
+      "spike": 0.48,
       "basis": "spike",
-      "engagement": 5440,
-      "metric": "5440 stars · 8582 open issues/PRs · v02.09.02.65 · +5.0 stars/day",
-      "link": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65",
-      "date": "2026-12-08",
-      "rank": 16
+      "engagement": 16836,
+      "metric": "16836 stars · 2083 open issues/PRs · v2.5.3 · +17.0 stars/day",
+      "link": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+      "date": "2026-12-09",
+      "rank": 17
+    },
+    {
+      "key": "youtube-_JglpJQn95Q",
+      "topic": "Bambu Lab P3C Review: Half the Price, Almost as Good!",
+      "source": "youtube",
+      "detail": "CNC Kitchen",
+      "score": 51.7,
+      "spike": 0.14,
+      "basis": "spike",
+      "engagement": 541746,
+      "metric": "541,746 views · 6,878 likes · 15d old",
+      "link": "https://www.youtube.com/watch?v=_JglpJQn95Q",
+      "date": "2026-12-09",
+      "rank": 18
     },
     {
       "key": "github-superslicer-2.5.59.13",
@@ -255,24 +284,25 @@ window.TREND_SIGNALS = {
       "spike": 0.14,
       "basis": "spike",
       "engagement": 4317,
-      "metric": "4317 stars · 1944 open issues/PRs · 2.5.59.13 · +0.0 stars/day",
+      "metric": "4317 stars · 1942 open issues/PRs · 2.5.59.13 · +0.0 stars/day",
       "link": "https://github.com/supermerill/SuperSlicer/releases/tag/2.5.59.13",
-      "date": "2026-12-08",
-      "rank": 17
+      "date": "2026-12-09",
+      "rank": 19
     },
     {
-      "key": "youtube-_JglpJQn95Q",
-      "topic": "Bambu Lab P3C Review: Half the Price, Almost as Good!",
-      "source": "youtube",
-      "detail": "CNC Kitchen",
-      "score": 51.5,
-      "spike": 0.13,
+      "key": "github-voron-2-v2.4r2",
+      "topic": "VoronDesign/Voron-2 V2.4r2: VORON V2.4r2",
+      "source": "github",
+      "category": "Printer Design",
+      "detail": "### Release Notes\r\n\r\nThis release contains QoL updates and improvements to the official release of the VORON2.4 3d printer.\r\nFor more detailed information about V2.4 itself, please refer to the offici…",
+      "score": 48.4,
+      "spike": -0.13,
       "basis": "spike",
-      "engagement": 537060,
-      "metric": "537,060 views · 6,846 likes · 14d old",
-      "link": "https://www.youtube.com/watch?v=_JglpJQn95Q",
-      "date": "2026-12-08",
-      "rank": 18
+      "engagement": 4638,
+      "metric": "4638 stars · 38 open issues/PRs · V2.4r2 · +1.0 stars/day",
+      "link": "https://github.com/VoronDesign/Voron-2/releases/tag/V2.4r2",
+      "date": "2026-12-09",
+      "rank": 20
     },
     {
       "key": "github-v-core-3-1.0.4",
@@ -286,23 +316,23 @@ window.TREND_SIGNALS = {
       "engagement": 360,
       "metric": "360 stars · 29 open issues/PRs · 1.0.4 · +0.0 stars/day",
       "link": "https://github.com/Rat-Rig/V-core-3/releases/tag/1.0.4",
-      "date": "2026-12-08",
-      "rank": 19
+      "date": "2026-12-09",
+      "rank": 21
     },
     {
-      "key": "github-orcaslicer-v2.5.3",
-      "topic": "OrcaSlicer/OrcaSlicer v2.5.3: OrcaSlicer V2.5.3 Official Release",
+      "key": "github-bambustudio-v02.09.02.65",
+      "topic": "bambulab/BambuStudio v02.09.02.65: 2.9.2.65 Public Release",
       "source": "github",
       "category": "Slicer",
-      "detail": "# What's Changed\n\nThis is the OrcaSlicer V2.5.3 release, a maintenance update on top of 2.5.2. Thank you to everyone who reported problems with 2.5.2!\n\nIt fixes crashes on the Calibration tab, in the…",
-      "score": 46.7,
-      "spike": -0.28,
+      "detail": "> 🌐 [English](#english) | [中文](#中文)\r\n\r\n<a id=\"english\"></a>\r\n## English\r\n\r\nThis Bambu Studio release fixes several known issues.\r\nYou can download the Flathub version for Linux from [Bambu Studio on F…",
+      "score": 47.5,
+      "spike": -1.04,
       "basis": "spike",
-      "engagement": 16819,
-      "metric": "16819 stars · 2106 open issues/PRs · v2.5.3 · +14.0 stars/day",
-      "link": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
-      "date": "2026-12-08",
-      "rank": 20
+      "engagement": 5442,
+      "metric": "5442 stars · 8593 open issues/PRs · v02.09.02.65 · +2.0 stars/day",
+      "link": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65",
+      "date": "2026-12-09",
+      "rank": 22
     },
     {
       "key": "github-prusaslicer-version-2.9.7",
@@ -313,11 +343,11 @@ window.TREND_SIGNALS = {
       "score": 42.3,
       "spike": -0.64,
       "basis": "spike",
-      "engagement": 9557,
-      "metric": "9557 stars · 903 open issues/PRs · version_2.9.7 · +2.0 stars/day",
+      "engagement": 9559,
+      "metric": "9559 stars · 908 open issues/PRs · version_2.9.7 · +2.0 stars/day",
       "link": "https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.7",
-      "date": "2026-12-08",
-      "rank": 21
+      "date": "2026-12-09",
+      "rank": 23
     },
     {
       "key": "github-cura-5.14.1",
@@ -328,11 +358,11 @@ window.TREND_SIGNALS = {
       "score": 42.2,
       "spike": -1.49,
       "basis": "spike",
-      "engagement": 7097,
-      "metric": "7097 stars · 3238 open issues/PRs · 5.14.1 · -1.0 stars/day",
+      "engagement": 7096,
+      "metric": "7096 stars · 3207 open issues/PRs · 5.14.1 · -1.0 stars/day",
       "link": "https://github.com/Ultimaker/Cura/releases/tag/5.14.1",
-      "date": "2026-12-08",
-      "rank": 22
+      "date": "2026-12-09",
+      "rank": 24
     },
     {
       "key": "youtube-uBuj87HsWt0",
@@ -340,28 +370,13 @@ window.TREND_SIGNALS = {
       "source": "youtube",
       "detail": "CNC Kitchen",
       "score": 39.5,
-      "spike": -0.88,
+      "spike": -0.87,
       "basis": "spike",
-      "engagement": 290939,
-      "metric": "290,939 views · 4,328 likes · 23d old",
+      "engagement": 292113,
+      "metric": "292,113 views · 4,336 likes · 24d old",
       "link": "https://www.youtube.com/watch?v=uBuj87HsWt0",
-      "date": "2026-12-08",
-      "rank": 23
-    },
-    {
-      "key": "github-voron-2-v2.4r2",
-      "topic": "VoronDesign/Voron-2 V2.4r2: VORON V2.4r2",
-      "source": "github",
-      "category": "Printer Design",
-      "detail": "### Release Notes\r\n\r\nThis release contains QoL updates and improvements to the official release of the VORON2.4 3d printer.\r\nFor more detailed information about V2.4 itself, please refer to the offici…",
-      "score": 39.3,
-      "spike": -0.89,
-      "basis": "spike",
-      "engagement": 4637,
-      "metric": "4637 stars · 38 open issues/PRs · V2.4r2 · +0.0 stars/day",
-      "link": "https://github.com/VoronDesign/Voron-2/releases/tag/V2.4r2",
-      "date": "2026-12-08",
-      "rank": 24
+      "date": "2026-12-09",
+      "rank": 25
     },
     {
       "key": "manufacturer-bambu-lab-just-make-things-makerworld-s-first-official-merch-collectio",
@@ -369,14 +384,14 @@ window.TREND_SIGNALS = {
       "source": "manufacturer",
       "category": "Hardware",
       "detail": "MakerWorld turns community spirit into wearable merch, celebrating creators with its first hoodie and T-shirt collection",
-      "score": 17.4,
+      "score": 13.0,
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-11-12 · 26d ago",
+      "metric": "Bambu Lab · published 2026-11-12 · 27d ago",
       "link": "https://blog.bambulab.com/just-make-things-makerworlds-first-official-merch-collection-goes-live-on-crowdfunding/",
-      "date": "2026-12-08",
-      "rank": 25
+      "date": "2026-12-09",
+      "rank": 26
     },
     {
       "key": "manufacturer-bambu-lab-bambu-lab-to-present-the-bambu-circle-programme-and-showcase",
@@ -384,14 +399,14 @@ window.TREND_SIGNALS = {
       "source": "manufacturer",
       "category": "Hardware",
       "detail": "November 17-20, Hall 12.1, Booth G01 - we will present Bambu Circle every day and open the waiting list for prospective partners",
-      "score": 13.0,
+      "score": 8.7,
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-11-11 · 27d ago",
+      "metric": "Bambu Lab · published 2026-11-11 · 28d ago",
       "link": "https://blog.bambulab.com/bambu-lab-to-present-the-bambu-circle-programme-and-showcase-h3c-and-r1-at-formnext-2026/",
-      "date": "2026-12-08",
-      "rank": 26
+      "date": "2026-12-09",
+      "rank": 27
     },
     {
       "key": "manufacturer-bambu-lab-from-cars-to-robotic-arms-inspiring-young-engineers-through-",
@@ -399,28 +414,13 @@ window.TREND_SIGNALS = {
       "source": "manufacturer",
       "category": "Hardware",
       "detail": "Growing up, I discovered my love for engineering through countless hands-on workshops and summer camps. Now, as a Bambu Lab School Ambassador, I've had the opportunity to share that same excitement wi…",
-      "score": 8.7,
-      "spike": null,
-      "basis": "recency",
-      "engagement": 0,
-      "metric": "Bambu Lab · published 2026-11-10 · 28d ago",
-      "link": "https://blog.bambulab.com/from-cars-to-robotic-arms-inspiring-young-engineers-through-hands-on-stem/",
-      "date": "2026-12-08",
-      "rank": 27
-    },
-    {
-      "key": "manufacturer-bambu-lab-the-impossible-slice-how-bambu-lab-h3c-made-mixed-nozzles-wo",
-      "topic": "The \"Impossible\" Slice: how Bambu Lab H3C made mixed nozzles work on different layer heights",
-      "source": "manufacturer",
-      "category": "Hardware",
-      "detail": "Thick and thin in one go. The first commercially available 3D printer to give every region of your print its own vertical resolution",
       "score": 4.3,
       "spike": null,
       "basis": "recency",
       "engagement": 0,
-      "metric": "Bambu Lab · published 2026-11-09 · 29d ago",
-      "link": "https://blog.bambulab.com/the-impossible-slice-how-bambu-lab-h3c-made-mixed-nozzles-work-on-different-layer-heights/",
-      "date": "2026-12-08",
+      "metric": "Bambu Lab · published 2026-11-10 · 29d ago",
+      "link": "https://blog.bambulab.com/from-cars-to-robotic-arms-inspiring-young-engineers-through-hands-on-stem/",
+      "date": "2026-12-09",
       "rank": 28
     }
   ],
