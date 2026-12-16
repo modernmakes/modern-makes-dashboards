@@ -1,6 +1,6 @@
 {
   "source": "manufacturer",
-  "fetched_at": "2026-12-16T02:23:50.505110+00:00",
+  "fetched_at": "2026-12-16T17:18:40.561625+00:00",
   "date": "2026-12-16",
   "items": [
     {
@@ -137,6 +137,15 @@
       "published": "2026-11-03T14:01:39+00:00",
       "published_raw": "Tue, 03 Nov 2026 14:01:39 GMT",
       "summary": "Nine materials in one machine, and the start of a new era in FFF 3D printing"
+    },
+    {
+      "manufacturer": "Prusa Research",
+      "id": "https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90/",
+      "title": "Johannes Gutenberg University Mainz cuts lab costs and lead times with the HT90",
+      "link": "https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90/",
+      "published": "2026-12-16T00:00:00+00:00",
+      "published_raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "summary": "The Streb group at Johannes Gutenberg University Mainz prints PEEK labware on a Prusa Pro HT90, replacing long waits and higher machining costs."
     },
     {
       "manufacturer": "Prusa Research",
@@ -308,15 +317,6 @@
       "published": "2026-07-23T10:00:22+00:00",
       "published_raw": "Thu, 23 Jul 2026 10:00:22 GMT",
       "summary": "Back in 2022, when we launched PA11 Carbon Fiber, we didn’t have any enclosed 3D printers with heating strong enough to support materials like pure…"
-    },
-    {
-      "manufacturer": "Prusa Research",
-      "id": "https://blog.prusa3d.com/indx_july_2026_update_137377/",
-      "title": "State of INDX – July 2026 Update: Founders Edition Shipping + What’s Next",
-      "link": "https://blog.prusa3d.com/indx_july_2026_update_137377/",
-      "published": "2026-07-03T09:46:16+00:00",
-      "published_raw": "Fri, 03 Jul 2026 09:46:16 GMT",
-      "summary": "The Bondtech INDX Founders Edition is out in the wild – huge congrats to our friends from Bondtech! 🙂"
     },
     {
       "manufacturer": "BigTreeTech",
